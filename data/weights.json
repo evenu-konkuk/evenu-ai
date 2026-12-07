@@ -1,0 +1,14 @@
+{
+  "weights_version": "w-literature",
+  "w_walk": 1.507,
+  "w_wait": 1.749,
+  "w_transfer": 11.24,
+  "alpha": 1.0,
+  "purpose_weights": {
+    "식사":   {"restaurant": 1.0, "cafe": 0.2, "pub": 0.0, "culture": 0.0},
+    "카페":   {"restaurant": 0.3, "cafe": 1.0, "pub": 0.0, "culture": 0.0},
+    "술자리": {"restaurant": 0.5, "cafe": 0.0, "pub": 1.0, "culture": 0.0},
+    "스터디": {"restaurant": 0.2, "cafe": 1.0, "pub": 0.0, "culture": 0.0},
+    "놀거리": {"restaurant": 0.2, "cafe": 0.2, "pub": 0.0, "culture": 1.0}
+  }
+}

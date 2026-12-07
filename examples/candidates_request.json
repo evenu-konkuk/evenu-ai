@@ -1,0 +1,22 @@
+{
+  "meeting_id": "101",
+  "calculation_id": "calc_101_003",
+  "users": [
+    {
+      "user_id": "201",
+      "lat": 37.4979,
+      "lng": 127.0276
+    },
+    {
+      "user_id": "202",
+      "lat": 37.6551,
+      "lng": 127.0613
+    },
+    {
+      "user_id": "203",
+      "lat": 37.5552,
+      "lng": 126.9369
+    }
+  ],
+  "max_candidates": 8
+}

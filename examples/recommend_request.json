@@ -1,0 +1,152 @@
+{
+  "meeting_id": "101",
+  "calculation_id": "calc_101_003",
+  "purposes": [
+    "식사",
+    "술자리"
+  ],
+  "options": {
+    "top_k": 3,
+    "include_reason": true
+  },
+  "candidates": [
+    {
+      "candidate_id": "hub_jongno3",
+      "place_name": "종로3가역",
+      "user_results": [
+        {
+          "user_id": "201",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 1800,
+          "moving_time": 1500,
+          "waiting_time": 120,
+          "walking_time": 180,
+          "transfer_count": 0
+        },
+        {
+          "user_id": "202",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 1860,
+          "moving_time": 1560,
+          "waiting_time": 120,
+          "walking_time": 180,
+          "transfer_count": 0
+        },
+        {
+          "user_id": "203",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 1500,
+          "moving_time": 1200,
+          "waiting_time": 120,
+          "walking_time": 180,
+          "transfer_count": 0
+        }
+      ]
+    },
+    {
+      "candidate_id": "hub_wangsimni",
+      "place_name": "왕십리역",
+      "user_results": [
+        {
+          "user_id": "201",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 600,
+          "moving_time": 420,
+          "waiting_time": 60,
+          "walking_time": 120,
+          "transfer_count": 0
+        },
+        {
+          "user_id": "202",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 2700,
+          "moving_time": 2100,
+          "waiting_time": 300,
+          "walking_time": 300,
+          "transfer_count": 1
+        },
+        {
+          "user_id": "203",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 1900,
+          "moving_time": 1500,
+          "waiting_time": 160,
+          "walking_time": 240,
+          "transfer_count": 1
+        }
+      ]
+    },
+    {
+      "candidate_id": "hub_kondae",
+      "place_name": "건대입구역",
+      "user_results": [
+        {
+          "user_id": "201",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 2100,
+          "moving_time": 1700,
+          "waiting_time": 160,
+          "walking_time": 240,
+          "transfer_count": 0
+        },
+        {
+          "user_id": "202",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 2400,
+          "moving_time": 1900,
+          "waiting_time": 200,
+          "walking_time": 300,
+          "transfer_count": 1
+        },
+        {
+          "user_id": "203",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 2400,
+          "moving_time": 1900,
+          "waiting_time": 200,
+          "walking_time": 300,
+          "transfer_count": 1
+        }
+      ]
+    },
+    {
+      "candidate_id": "hub_seongsu",
+      "place_name": "성수역",
+      "user_results": [
+        {
+          "user_id": "201",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 2000,
+          "moving_time": 1600,
+          "waiting_time": 160,
+          "walking_time": 240,
+          "transfer_count": 0
+        },
+        {
+          "user_id": "202",
+          "status": "no_route"
+        },
+        {
+          "user_id": "203",
+          "status": "ok",
+          "distance": 10000,
+          "total_time": 2300,
+          "moving_time": 1800,
+          "waiting_time": 200,
+          "walking_time": 300,
+          "transfer_count": 1
+        }
+      ]
+    }
+  ]
+}
