@@ -1,0 +1,140 @@
+{
+  "meeting_id": "101",
+  "calculation_id": "calc_101_003",
+  "algorithm_version": "v1.0",
+  "weights_version": "w-literature",
+  "top_recommendations": [
+    {
+      "rank": 1,
+      "candidate_id": "hub_jongno3",
+      "place_name": "종로3가역",
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "1호선",
+        "3호선",
+        "5호선"
+      ],
+      "label_type": "fairest",
+      "label": "이동 부담이 가장 공평한 곳",
+      "metrics": {
+        "avg_total_time_min": 28.7,
+        "max_gap_min": 6.0,
+        "avg_transfer_count": 0.0
+      },
+      "user_breakdown": [
+        {
+          "user_id": "201",
+          "total_time_min": 30.0,
+          "perceived_time_min": 33.0
+        },
+        {
+          "user_id": "202",
+          "total_time_min": 31.0,
+          "perceived_time_min": 34.0
+        },
+        {
+          "user_id": "203",
+          "total_time_min": 25.0,
+          "perceived_time_min": 28.0
+        }
+      ],
+      "scores": {
+        "cost": 34.3,
+        "fairness_score": 82,
+        "purpose_score": 100.0
+      },
+      "reason": "세 분 모두 25~31분 사이에 도착하고 환승 없이 갈 수 있어요. 가장 먼 사람과 가장 가까운 사람의 차이가 6분이에요.",
+      "reason_source": "template"
+    },
+    {
+      "rank": 2,
+      "candidate_id": "hub_kondae",
+      "place_name": "건대입구역",
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "2호선",
+        "7호선"
+      ],
+      "label_type": "purpose",
+      "label": "모임 목적에 잘 맞는 곳",
+      "metrics": {
+        "avg_total_time_min": 38.3,
+        "max_gap_min": 5.0,
+        "avg_transfer_count": 0.7
+      },
+      "user_breakdown": [
+        {
+          "user_id": "201",
+          "total_time_min": 35.0,
+          "perceived_time_min": 39.0
+        },
+        {
+          "user_id": "202",
+          "total_time_min": 40.0,
+          "perceived_time_min": 56.3
+        },
+        {
+          "user_id": "203",
+          "total_time_min": 40.0,
+          "perceived_time_min": 56.3
+        }
+      ],
+      "scores": {
+        "cost": 58.7,
+        "fairness_score": 69,
+        "purpose_score": 89.0
+      },
+      "reason": "세 분 모두 35~40분 사이에 도착하고 환승은 최대 1번이에요. 모임 목적에 맞는 가게가 많은 편인 술집·놀거리형 거점이에요.",
+      "reason_source": "template"
+    },
+    {
+      "rank": 3,
+      "candidate_id": "hub_wangsimni",
+      "place_name": "왕십리역",
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "2호선",
+        "5호선",
+        "경의중앙선",
+        "수인분당선"
+      ],
+      "label_type": "fastest",
+      "label": "가장 빨리 모이는 곳",
+      "metrics": {
+        "avg_total_time_min": 28.9,
+        "max_gap_min": 35.0,
+        "avg_transfer_count": 0.7
+      },
+      "user_breakdown": [
+        {
+          "user_id": "201",
+          "total_time_min": 10.0,
+          "perceived_time_min": 11.8
+        },
+        {
+          "user_id": "202",
+          "total_time_min": 45.0,
+          "perceived_time_min": 62.5
+        },
+        {
+          "user_id": "203",
+          "total_time_min": 31.7,
+          "perceived_time_min": 46.9
+        }
+      ],
+      "scores": {
+        "cost": 61.6,
+        "fairness_score": 19,
+        "purpose_score": 86.9
+      },
+      "reason": "세 분 모두 10~45분 사이에 도착하고 환승은 최대 1번이에요. 공평성보다 이동 시간을 우선할 때 고를 만한 곳이에요.",
+      "reason_source": "template"
+    }
+  ],
+  "excluded": [
+    {
+      "candidate_id": "hub_seongsu",
+      "reason": "no_route"
+    }
+  ]
+}

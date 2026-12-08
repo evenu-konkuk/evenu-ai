@@ -1,0 +1,686 @@
+{
+  "_source_transit_lines": "transit_lines: 서울시 역사마스터 정보.csv 기준 자동 생성 (2026-12-07), scripts/build_transit_lines.py, 거점 반경 600m 안의 같은 이름 역만 인정",
+  "_note": "상가(상권)정보 CSV(2026-09) 반경 700m 집계(놀거리=노래방/당구장/PC방/오락장/볼링 등). hub_type=카페·술집·놀거리 비중 K-means(k=3) 결과.",
+  "hubs": [
+    {
+      "candidate_id": "hub_gangnam",
+      "place_name": "강남역",
+      "lat": 37.4979,
+      "lng": 127.0276,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "2호선",
+        "신분당선"
+      ],
+      "store_counts": {
+        "restaurant": 1281,
+        "cafe": 326,
+        "pub": 198,
+        "culture": 127
+      }
+    },
+    {
+      "candidate_id": "hub_kondae",
+      "place_name": "건대입구역",
+      "lat": 37.5404,
+      "lng": 127.0692,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "2호선",
+        "7호선"
+      ],
+      "store_counts": {
+        "restaurant": 863,
+        "cafe": 211,
+        "pub": 153,
+        "culture": 169
+      }
+    },
+    {
+      "candidate_id": "hub_jamsil",
+      "place_name": "잠실역",
+      "lat": 37.5133,
+      "lng": 127.1001,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "2호선",
+        "8호선"
+      ],
+      "store_counts": {
+        "restaurant": 536,
+        "cafe": 121,
+        "pub": 10,
+        "culture": 17
+      }
+    },
+    {
+      "candidate_id": "hub_seongsu",
+      "place_name": "성수역",
+      "lat": 37.5445,
+      "lng": 127.056,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "2호선"
+      ],
+      "store_counts": {
+        "restaurant": 709,
+        "cafe": 191,
+        "pub": 68,
+        "culture": 45
+      }
+    },
+    {
+      "candidate_id": "hub_sicheong",
+      "place_name": "시청역",
+      "lat": 37.5657,
+      "lng": 126.9769,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "1호선",
+        "2호선"
+      ],
+      "store_counts": {
+        "restaurant": 1362,
+        "cafe": 359,
+        "pub": 108,
+        "culture": 23
+      }
+    },
+    {
+      "candidate_id": "hub_hongdae",
+      "place_name": "홍대입구역",
+      "lat": 37.5572,
+      "lng": 126.9245,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "2호선",
+        "경의중앙선",
+        "공항철도"
+      ],
+      "store_counts": {
+        "restaurant": 1528,
+        "cafe": 487,
+        "pub": 300,
+        "culture": 144
+      }
+    },
+    {
+      "candidate_id": "hub_sinchon",
+      "place_name": "신촌역",
+      "lat": 37.5551,
+      "lng": 126.9368,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "2호선"
+      ],
+      "store_counts": {
+        "restaurant": 944,
+        "cafe": 259,
+        "pub": 198,
+        "culture": 85
+      }
+    },
+    {
+      "candidate_id": "hub_hapjeong",
+      "place_name": "합정역",
+      "lat": 37.5496,
+      "lng": 126.9137,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "2호선",
+        "6호선"
+      ],
+      "store_counts": {
+        "restaurant": 970,
+        "cafe": 292,
+        "pub": 221,
+        "culture": 82
+      }
+    },
+    {
+      "candidate_id": "hub_sadang",
+      "place_name": "사당역",
+      "lat": 37.4765,
+      "lng": 126.9816,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "2호선",
+        "4호선"
+      ],
+      "store_counts": {
+        "restaurant": 664,
+        "cafe": 135,
+        "pub": 157,
+        "culture": 84
+      }
+    },
+    {
+      "candidate_id": "hub_jongno3",
+      "place_name": "종로3가역",
+      "lat": 37.5704,
+      "lng": 126.9922,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "1호선",
+        "3호선",
+        "5호선"
+      ],
+      "store_counts": {
+        "restaurant": 1483,
+        "cafe": 362,
+        "pub": 457,
+        "culture": 98
+      }
+    },
+    {
+      "candidate_id": "hub_wangsimni",
+      "place_name": "왕십리역",
+      "lat": 37.5612,
+      "lng": 127.0371,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "2호선",
+        "5호선",
+        "경의중앙선",
+        "수인분당선"
+      ],
+      "store_counts": {
+        "restaurant": 777,
+        "cafe": 141,
+        "pub": 132,
+        "culture": 75
+      }
+    },
+    {
+      "candidate_id": "hub_express",
+      "place_name": "고속터미널역",
+      "lat": 37.5049,
+      "lng": 127.0049,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "3호선",
+        "7호선",
+        "9호선"
+      ],
+      "store_counts": {
+        "restaurant": 405,
+        "cafe": 93,
+        "pub": 10,
+        "culture": 16
+      }
+    },
+    {
+      "candidate_id": "hub_yeouido",
+      "place_name": "여의도역",
+      "lat": 37.5216,
+      "lng": 126.9243,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "5호선",
+        "9호선"
+      ],
+      "store_counts": {
+        "restaurant": 972,
+        "cafe": 195,
+        "pub": 146,
+        "culture": 14
+      }
+    },
+    {
+      "candidate_id": "hub_seolleung",
+      "place_name": "선릉역",
+      "lat": 37.5045,
+      "lng": 127.049,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "2호선",
+        "수인분당선"
+      ],
+      "store_counts": {
+        "restaurant": 948,
+        "cafe": 246,
+        "pub": 108,
+        "culture": 59
+      }
+    },
+    {
+      "candidate_id": "hub_seoul_station",
+      "place_name": "서울역",
+      "lat": 37.5547,
+      "lng": 126.9707,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "1호선",
+        "4호선",
+        "경의중앙선",
+        "공항철도",
+        "GTX-A"
+      ],
+      "store_counts": {
+        "restaurant": 624,
+        "cafe": 166,
+        "pub": 58,
+        "culture": 23
+      }
+    },
+    {
+      "candidate_id": "hub_euljiro1",
+      "place_name": "을지로입구역",
+      "lat": 37.566,
+      "lng": 126.9822,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "2호선"
+      ],
+      "store_counts": {
+        "restaurant": 1732,
+        "cafe": 448,
+        "pub": 214,
+        "culture": 73
+      }
+    },
+    {
+      "candidate_id": "hub_euljiro3",
+      "place_name": "을지로3가역",
+      "lat": 37.5662,
+      "lng": 126.9926,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "2호선",
+        "3호선"
+      ],
+      "store_counts": {
+        "restaurant": 1384,
+        "cafe": 349,
+        "pub": 401,
+        "culture": 94
+      }
+    },
+    {
+      "candidate_id": "hub_myeongdong",
+      "place_name": "명동역",
+      "lat": 37.5609,
+      "lng": 126.9863,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "4호선"
+      ],
+      "store_counts": {
+        "restaurant": 1150,
+        "cafe": 319,
+        "pub": 146,
+        "culture": 27
+      }
+    },
+    {
+      "candidate_id": "hub_dongdaemun",
+      "place_name": "동대문역사문화공원역",
+      "lat": 37.5651,
+      "lng": 127.0079,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "2호선",
+        "4호선",
+        "5호선"
+      ],
+      "store_counts": {
+        "restaurant": 779,
+        "cafe": 167,
+        "pub": 93,
+        "culture": 43
+      }
+    },
+    {
+      "candidate_id": "hub_jonggak",
+      "place_name": "종각역",
+      "lat": 37.5702,
+      "lng": 126.9831,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "1호선"
+      ],
+      "store_counts": {
+        "restaurant": 1860,
+        "cafe": 441,
+        "pub": 307,
+        "culture": 90
+      }
+    },
+    {
+      "candidate_id": "hub_gwanghwamun",
+      "place_name": "광화문역",
+      "lat": 37.571,
+      "lng": 126.9768,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "5호선"
+      ],
+      "store_counts": {
+        "restaurant": 1265,
+        "cafe": 315,
+        "pub": 128,
+        "culture": 24
+      }
+    },
+    {
+      "candidate_id": "hub_itaewon",
+      "place_name": "이태원역",
+      "lat": 37.5345,
+      "lng": 126.9946,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "6호선"
+      ],
+      "store_counts": {
+        "restaurant": 638,
+        "cafe": 127,
+        "pub": 188,
+        "culture": 16
+      }
+    },
+    {
+      "candidate_id": "hub_hyehwa",
+      "place_name": "혜화역",
+      "lat": 37.5822,
+      "lng": 127.0018,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "4호선"
+      ],
+      "store_counts": {
+        "restaurant": 567,
+        "cafe": 194,
+        "pub": 83,
+        "culture": 55
+      }
+    },
+    {
+      "candidate_id": "hub_nowon",
+      "place_name": "노원역",
+      "lat": 37.6551,
+      "lng": 127.0617,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "4호선",
+        "7호선"
+      ],
+      "store_counts": {
+        "restaurant": 610,
+        "cafe": 124,
+        "pub": 111,
+        "culture": 106
+      }
+    },
+    {
+      "candidate_id": "hub_sillim",
+      "place_name": "신림역",
+      "lat": 37.4843,
+      "lng": 126.9297,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "2호선",
+        "신림선"
+      ],
+      "store_counts": {
+        "restaurant": 856,
+        "cafe": 182,
+        "pub": 305,
+        "culture": 146
+      }
+    },
+    {
+      "candidate_id": "hub_snu",
+      "place_name": "서울대입구역",
+      "lat": 37.4813,
+      "lng": 126.9527,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "2호선"
+      ],
+      "store_counts": {
+        "restaurant": 903,
+        "cafe": 212,
+        "pub": 160,
+        "culture": 74
+      }
+    },
+    {
+      "candidate_id": "hub_gyodae",
+      "place_name": "교대역",
+      "lat": 37.4934,
+      "lng": 127.0147,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "2호선",
+        "3호선"
+      ],
+      "store_counts": {
+        "restaurant": 737,
+        "cafe": 188,
+        "pub": 81,
+        "culture": 62
+      }
+    },
+    {
+      "candidate_id": "hub_yeoksam",
+      "place_name": "역삼역",
+      "lat": 37.5006,
+      "lng": 127.0364,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "2호선"
+      ],
+      "store_counts": {
+        "restaurant": 1145,
+        "cafe": 302,
+        "pub": 146,
+        "culture": 68
+      }
+    },
+    {
+      "candidate_id": "hub_samsung",
+      "place_name": "삼성역",
+      "lat": 37.5088,
+      "lng": 127.0631,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "2호선",
+        "GTX-A"
+      ],
+      "store_counts": {
+        "restaurant": 693,
+        "cafe": 187,
+        "pub": 57,
+        "culture": 33
+      }
+    },
+    {
+      "candidate_id": "hub_apgujeong",
+      "place_name": "압구정역",
+      "lat": 37.5271,
+      "lng": 127.0285,
+      "hub_type": "카페·식사형",
+      "transit_lines": [
+        "3호선"
+      ],
+      "store_counts": {
+        "restaurant": 540,
+        "cafe": 143,
+        "pub": 58,
+        "culture": 18
+      }
+    },
+    {
+      "candidate_id": "hub_sinsa",
+      "place_name": "신사역",
+      "lat": 37.5164,
+      "lng": 127.0203,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "3호선",
+        "신분당선"
+      ],
+      "store_counts": {
+        "restaurant": 778,
+        "cafe": 182,
+        "pub": 125,
+        "culture": 51
+      }
+    },
+    {
+      "candidate_id": "hub_yangjae",
+      "place_name": "양재역",
+      "lat": 37.4845,
+      "lng": 127.0343,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "3호선",
+        "신분당선"
+      ],
+      "store_counts": {
+        "restaurant": 541,
+        "cafe": 128,
+        "pub": 76,
+        "culture": 44
+      }
+    },
+    {
+      "candidate_id": "hub_yeongdeungpo",
+      "place_name": "영등포역",
+      "lat": 37.5159,
+      "lng": 126.9076,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "1호선"
+      ],
+      "store_counts": {
+        "restaurant": 722,
+        "cafe": 109,
+        "pub": 168,
+        "culture": 109
+      }
+    },
+    {
+      "candidate_id": "hub_sindorim",
+      "place_name": "신도림역",
+      "lat": 37.5088,
+      "lng": 126.8913,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "1호선",
+        "2호선"
+      ],
+      "store_counts": {
+        "restaurant": 548,
+        "cafe": 125,
+        "pub": 92,
+        "culture": 48
+      }
+    },
+    {
+      "candidate_id": "hub_gasan",
+      "place_name": "가산디지털단지역",
+      "lat": 37.4816,
+      "lng": 126.8827,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "1호선",
+        "7호선"
+      ],
+      "store_counts": {
+        "restaurant": 779,
+        "cafe": 210,
+        "pub": 109,
+        "culture": 87
+      }
+    },
+    {
+      "candidate_id": "hub_gongdeok",
+      "place_name": "공덕역",
+      "lat": 37.544,
+      "lng": 126.9516,
+      "hub_type": "복합 상권형",
+      "transit_lines": [
+        "5호선",
+        "6호선",
+        "경의중앙선",
+        "공항철도"
+      ],
+      "store_counts": {
+        "restaurant": 855,
+        "cafe": 190,
+        "pub": 118,
+        "culture": 51
+      }
+    },
+    {
+      "candidate_id": "hub_yeonsinnae",
+      "place_name": "연신내역",
+      "lat": 37.619,
+      "lng": 126.9211,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "3호선",
+        "6호선",
+        "GTX-A"
+      ],
+      "store_counts": {
+        "restaurant": 689,
+        "cafe": 135,
+        "pub": 166,
+        "culture": 107
+      }
+    },
+    {
+      "candidate_id": "hub_cheonho",
+      "place_name": "천호역",
+      "lat": 37.5385,
+      "lng": 127.1236,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "5호선",
+        "8호선"
+      ],
+      "store_counts": {
+        "restaurant": 628,
+        "cafe": 127,
+        "pub": 130,
+        "culture": 83
+      }
+    },
+    {
+      "candidate_id": "hub_cheongnyangni",
+      "place_name": "청량리역",
+      "lat": 37.5802,
+      "lng": 127.0467,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "1호선",
+        "경의중앙선",
+        "수인분당선"
+      ],
+      "store_counts": {
+        "restaurant": 648,
+        "cafe": 113,
+        "pub": 97,
+        "culture": 54
+      }
+    },
+    {
+      "candidate_id": "hub_guro_digital",
+      "place_name": "구로디지털단지역",
+      "lat": 37.4852,
+      "lng": 126.9015,
+      "hub_type": "술집·놀거리형",
+      "transit_lines": [
+        "2호선"
+      ],
+      "store_counts": {
+        "restaurant": 775,
+        "cafe": 155,
+        "pub": 168,
+        "culture": 172
+      }
+    }
+  ]
+}
