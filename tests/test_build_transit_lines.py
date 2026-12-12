@@ -2,6 +2,7 @@
 
 import csv
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -29,7 +30,8 @@ def run(tmp_path, *extra):
     with open(src, "w", encoding="cp949", newline="") as f:  # 공공데이터 CSV는 cp949인 경우가 많다
         csv.writer(f).writerows(ROWS)
     out = subprocess.run([sys.executable, str(SCRIPT), str(src), "--hubs", str(hubs), *extra],
-                         capture_output=True, text=True, encoding="utf-8")
+                         capture_output=True, text=True, encoding="utf-8",
+                         env={**os.environ, "PYTHONIOENCODING": "utf-8"})  # 윈도우 기본 출력(cp949) 대신 utf-8
     return out, {h["place_name"]: h for h in json.loads(hubs.read_text(encoding="utf-8"))["hubs"]}, hubs
 
 

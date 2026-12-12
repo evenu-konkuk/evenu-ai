@@ -79,14 +79,19 @@ class UserResult(BaseModel):
     distance: Optional[int] = Field(None, ge=0, description="m")
     total_time: Optional[int] = Field(None, ge=0, description="초")
     moving_time: Optional[int] = Field(None, ge=0, description="초. 차내 시간")
-    waiting_time: Optional[int] = Field(None, ge=0, description="초")
+    waiting_time: Optional[int] = Field(
+        None, ge=0,
+        description="초. 카카오 공개 API에는 대기시간이 없어 null이어도 된다 "
+                    "(null이면 total_time - moving_time - walking_time, 음수면 0으로 계산)",
+    )
     walking_time: Optional[int] = Field(None, ge=0, description="초")
     transfer_count: Optional[int] = Field(None, ge=0)
 
     @model_validator(mode="after")
     def _required_by_status(self):
         if self.status == "ok":
-            need = ["total_time", "moving_time", "waiting_time", "walking_time", "transfer_count"]
+            # waiting_time은 카카오 응답에 없어서 필수에서 뺐다 (engine.waiting_seconds 참고)
+            need = ["total_time", "moving_time", "walking_time", "transfer_count"]
             missing = [f for f in need if getattr(self, f) is None]
             if missing:
                 raise ValueError(f"status=ok 인 user_results에는 {', '.join(missing)} 가 필요합니다.")
