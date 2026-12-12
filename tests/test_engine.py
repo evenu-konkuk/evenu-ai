@@ -193,7 +193,7 @@ def test_unknown_candidate_still_scored():
         lambda b: b.update(purposes=["상관없음", "식사"]),  # 상관없음은 혼자만
         lambda b: b.update(purposes=["볼링"]),  # 없는 목적
         lambda b: b.update(purposes=[]),
-        lambda b: b["candidates"][0]["user_results"][0].pop("moving_time"),  # ok인데 값 빠짐
+        lambda b: b["candidates"][0]["user_results"][0].pop("moving_time"),  # ok인데 값 빠짐 (waiting_time은 빠져도 됨)
         lambda b: b["candidates"].append(b["candidates"][0]),  # 후보 중복
         lambda b: b["candidates"][0]["user_results"].pop(),  # 후보마다 참여자 집합이 다름
         lambda b: b["options"].update(top_k=5),
@@ -215,3 +215,28 @@ def test_weights_file_hot_reload(test_data_dir):
     res = run_rec(recommend_body([SPEC_KONDAE]))
     assert res.weights_version == "w-survey-v1"
     assert res.top_recommendations[0].scores.cost == 52.5  # 48 + 0.5 × 9
+
+
+# ---------------------------------------------------------------------------
+# waiting_time null (카카오 공개 API에는 대기시간이 없음)
+# ---------------------------------------------------------------------------
+
+def test_waiting_null_accepted_and_derived():
+    cand = json.loads(json.dumps(SPEC_KONDAE))
+    for r in cand["user_results"]:
+        r["waiting_time"] = None  # 대기 300초·240초가 total_time 안에 들어 있는 상태
+    res = run_rec(recommend_body([cand]))
+    perceived = {u.user_id: u.perceived_time_min for u in res.top_recommendations[0].user_breakdown}
+    assert perceived == {"201": 57.0, "202": 39.0}  # 나머지 = 대기로 계산해서 원래 값과 같다
+
+
+def test_waiting_missing_key_and_no_room_is_zero():
+    cand = {"candidate_id": "hub_kondae", "place_name": "건대입구역", "user_results": [
+        {"user_id": "201", "status": "ok", "total_time": 1800, "moving_time": 1500,
+         "walking_time": 300, "transfer_count": 0},  # waiting_time 키 자체가 없음, 남는 시간 0
+        {"user_id": "202", "status": "ok", "total_time": 1000, "moving_time": 900,
+         "walking_time": 300, "transfer_count": 0}]}  # 합이 total보다 큼 → 음수 대신 0
+    res = run_rec(recommend_body([cand]))
+    p = {u.user_id: u.perceived_time_min for u in res.top_recommendations[0].user_breakdown}
+    assert p["201"] == round(25 + 1.507 * 5, 1)
+    assert p["202"] == round(15 + 1.507 * 5, 1)

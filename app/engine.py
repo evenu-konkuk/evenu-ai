@@ -48,6 +48,14 @@ def select_candidates(req: CandidatesRequest) -> CandidatesResponse:
 
 
 # ------------------------------------------------------------- recommend
+def waiting_seconds(r) -> int:
+    """대기시간(초). 카카오 공개 대중교통 API에는 대기시간 필드가 없어 null로 들어온다.
+    그때는 전체 시간에서 차내·도보 시간을 뺀 나머지를 대기로 보고, 음수면 0으로 둔다."""
+    if r.waiting_time is not None:
+        return r.waiting_time
+    return max(0, (r.total_time or 0) - (r.moving_time or 0) - (r.walking_time or 0))
+
+
 def perceived_minutes(r, w: Weights) -> float:
     """체감시간 P = 차내 + w_walk*도보 + w_wait*대기 + w_transfer*환승 (분)."""
     if r.status == "walk_only":
@@ -56,7 +64,7 @@ def perceived_minutes(r, w: Weights) -> float:
     return (
         r.moving_time / 60.0
         + w.w_walk * r.walking_time / 60.0
-        + w.w_wait * r.waiting_time / 60.0
+        + w.w_wait * waiting_seconds(r) / 60.0
         + w.w_transfer * r.transfer_count
     )
 
